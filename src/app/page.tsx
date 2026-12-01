@@ -1,69 +1,169 @@
-import Image from "next/image";
+const stats = [
+  { label: "Career matches", value: "12", icon: "✦" },
+  { label: "Skills identified", value: "08", icon: "◇" },
+  { label: "Goals completed", value: "04", icon: "✓" },
+];
+
+const careers = [
+  { name: "Software Engineer", category: "Technology", match: "96%", color: "gold" },
+  { name: "Data Scientist", category: "Data & Analytics", match: "91%", color: "blue" },
+  { name: "AI Researcher", category: "Artificial Intelligence", match: "87%", color: "brown" },
+];
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="dashboard">
+
+      <aside className="sidebar">
+        <div className="brand">
+          <div className="brand-mark">A.</div>
+          <div>
+            <h2>acado</h2>
+            <span>YOUR FUTURE, MAPPED.</span>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="nav-section">
+          <p className="nav-label">WORKSPACE</p>
+          <a className="nav-item active"><span>⌂</span> Overview</a>
+          <a className="nav-item"><span>✦</span> Career Discovery</a>
+          <a className="nav-item"><span>▤</span> My Roadmap</a>
+          <a className="nav-item"><span>◎</span> Explore Colleges</a>
+          <a className="nav-item"><span>◷</span> Entrance Exams</a>
         </div>
-      </main>
-    </div>
+
+        <div className="nav-section">
+          <p className="nav-label">GROWTH</p>
+          <a className="nav-item"><span>◇</span> Skill Development</a>
+          <a className="nav-item"><span>☆</span> Opportunities</a>
+          <a className="nav-item"><span>◉</span> AI Career Assistant</a>
+        </div>
+
+        <div className="sidebar-bottom">
+          <div className="help-card">
+            <span>✦</span>
+            <h4>A little guidance goes a long way.</h4>
+            <p>Your next step is closer than you think.</p>
+            <button>Explore guidance ↗</button>
+          </div>
+          <div className="profile">
+            <div className="avatar">S</div>
+            <div>
+              <strong>Student Account</strong>
+              <span>Personal workspace</span>
+            </div>
+            <span className="profile-menu">···</span>
+          </div>
+        </div>
+      </aside>
+
+      <section className="main-area">
+        <header className="topbar">
+          <div>
+            <span className="breadcrumb">WORKSPACE / </span>
+            <span className="breadcrumb-current">OVERVIEW</span>
+          </div>
+          <div className="topbar-right">
+            <span className="date">YOUR JOURNEY STARTS HERE</span>
+            <button className="notification">♧</button>
+            <div className="top-avatar">S</div>
+          </div>
+        </header>
+
+        <div className="content">
+
+          <section className="welcome">
+            <div>
+              <span className="eyebrow">TUESDAY, DECEMBER 01, 2026</span>
+              <h1>Your future isn't<br />a <em>guessing game.</em></h1>
+              <p>
+                Every great career begins with understanding yourself.
+                Let's make your next move count.
+              </p>
+              <button className="primary-btn">
+                Explore my career path <span>↗</span>
+              </button>
+            </div>
+
+            <div className="welcome-art">
+              <div className="orbit orbit-one"></div>
+              <div className="orbit orbit-two"></div>
+              <div className="sun"></div>
+              <div className="art-center">A.</div>
+              <span className="art-label label-one">DISCOVER</span>
+              <span className="art-label label-two">GROW</span>
+              <span className="art-label label-three">ACHIEVE</span>
+            </div>
+          </section>
+
+          <section className="stats-grid">
+            {stats.map((stat) => (
+              <div className="stat-card" key={stat.label}>
+                <div className="stat-top">
+                  <span>{stat.label}</span>
+                  <span className="stat-icon">{stat.icon}</span>
+                </div>
+                <strong>{stat.value}</strong>
+                <small>Personalised insights</small>
+              </div>
+            ))}
+          </section>
+
+          <section className="section-heading">
+            <div>
+              <span className="eyebrow">BUILT AROUND YOU</span>
+              <h2>Your career possibilities</h2>
+              <p>Explore paths that align with your interests and strengths.</p>
+            </div>
+            <button className="text-btn">View all careers ↗</button>
+          </section>
+
+          <section className="career-grid">
+            {careers.map((career, index) => (
+              <article className="career-card" key={career.name}>
+                <div className={`career-symbol ${career.color}`}>
+                  {index === 0 ? "⌘" : index === 1 ? "◈" : "✳"}
+                </div>
+                <span className="match">{career.match} MATCH</span>
+                <h3>{career.name}</h3>
+                <p>{career.category}</p>
+                <div className="career-footer">
+                  <span>Explore career</span>
+                  <span>↗</span>
+                </div>
+              </article>
+            ))}
+          </section>
+
+          <section className="bottom-grid">
+            <div className="roadmap-card">
+              <div className="card-heading">
+                <div>
+                  <span className="eyebrow">YOUR NEXT CHAPTER</span>
+                  <h2>Build your roadmap</h2>
+                </div>
+                <span className="roadmap-icon">⌁</span>
+              </div>
+              <p>A clear direction makes every step meaningful. Start building a plan towards your dream career.</p>
+              <button className="outline-btn">Create my roadmap ↗</button>
+            </div>
+
+            <div className="insight-card">
+              <span className="eyebrow">A THOUGHT TO TAKE WITH YOU</span>
+              <div className="quote-mark">“</div>
+              <h3>You don't have to<br />have it all figured out.</h3>
+              <p>You just need to know what your next step is.</p>
+              <span className="quote-author">THE ACADO PHILOSOPHY</span>
+            </div>
+          </section>
+
+          <footer className="footer">
+            <span>ACADO © 2026</span>
+            <span>DISCOVER YOUR DIRECTION. DESIGN YOUR FUTURE.</span>
+          </footer>
+
+        </div>
+      </section>
+    </main>
   );
 }
