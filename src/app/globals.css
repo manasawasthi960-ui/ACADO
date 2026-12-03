@@ -1049,3 +1049,676 @@ button {
     padding: 30px 20px;
   }
 }
+
+/* ==========================================
+   ACADO — CAREER DISCOVERY EXPERIENCE
+========================================== */
+
+.discovery-page {
+  min-height: 100vh;
+  background: #FAF7F0;
+  color: #26334A;
+  font-family: "DM Sans", sans-serif;
+}
+
+.discovery-topbar {
+  height: 82px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #E9E2D5;
+  background: #FAF7F0;
+}
+
+.discovery-brand {
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  font-weight: 700;
+  color: #2E4365;
+  text-decoration: none;
+  letter-spacing: -2px;
+}
+
+.discovery-brand span {
+  color: #E59D2C;
+}
+
+.discovery-back {
+  color: #2E4365;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.discovery-back:hover {
+  color: #E59D2C;
+}
+
+/* HERO */
+
+.discovery-hero {
+  min-height: 490px;
+  padding: 75px 10%;
+  background: #2E4365;
+  color: #FAF7F0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.discovery-hero::before {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  border: 1px solid rgba(243, 213, 141, 0.15);
+  right: 9%;
+  top: -100px;
+}
+
+.discovery-hero-content {
+  max-width: 570px;
+  position: relative;
+  z-index: 2;
+}
+
+.discovery-eyebrow,
+.section-eyebrow {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #E59D2C;
+}
+
+.discovery-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 5vw, 65px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -2px;
+  margin: 25px 0 18px;
+}
+
+.discovery-hero h1 span {
+  color: #F3D58D;
+  font-style: italic;
+}
+
+.discovery-hero-content > p {
+  color: #D5DCE7;
+  max-width: 470px;
+  line-height: 1.8;
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+.discovery-search {
+  width: min(100%, 490px);
+  height: 58px;
+  padding: 0 17px;
+  background: #FAF7F0;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border-radius: 5px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.discovery-search > span:first-child {
+  font-size: 27px;
+  color: #8A3B08;
+}
+
+.discovery-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #26334A;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.discovery-search input::placeholder {
+  color: #99968C;
+}
+
+.search-shortcut {
+  font-size: 9px;
+  letter-spacing: 1px;
+  font-weight: 800;
+  color: #8A3B08;
+}
+
+/* HERO ORBIT VISUAL */
+
+.discovery-hero-art {
+  width: 350px;
+  height: 350px;
+  position: relative;
+  flex-shrink: 0;
+  margin-right: 3%;
+}
+
+.orbit {
+  position: absolute;
+  border: 1px solid rgba(243, 213, 141, 0.35);
+  border-radius: 50%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  animation: orbitPulse 5s ease-in-out infinite;
+}
+
+.orbit-one {
+  width: 140px;
+  height: 140px;
+}
+
+.orbit-two {
+  width: 235px;
+  height: 235px;
+  animation-delay: 0.5s;
+}
+
+.orbit-three {
+  width: 330px;
+  height: 330px;
+  animation-delay: 1s;
+}
+
+.discovery-center {
+  width: 105px;
+  height: 105px;
+  background: #E59D2C;
+  color: #26334A;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  box-shadow: 0 0 50px rgba(229, 157, 44, 0.3);
+}
+
+.discovery-center span {
+  font-size: 35px;
+}
+
+.discovery-center small {
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.orbit-label {
+  position: absolute;
+  padding: 9px 14px;
+  background: rgba(250, 247, 240, 0.12);
+  border: 1px solid rgba(243, 213, 141, 0.3);
+  color: #F3D58D;
+  backdrop-filter: blur(8px);
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.label-one {
+  top: 28px;
+  left: 115px;
+}
+
+.label-two {
+  right: -15px;
+  top: 155px;
+}
+
+.label-three {
+  bottom: 30px;
+  left: 105px;
+}
+
+.label-four {
+  left: -15px;
+  top: 155px;
+}
+
+@keyframes orbitPulse {
+  0%, 100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* CAREER EXPLORATION */
+
+.discovery-section {
+  max-width: 1280px;
+  padding: 90px 45px;
+  margin: auto;
+}
+
+.discovery-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.discovery-section-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 500;
+  margin: 13px 0 8px;
+  letter-spacing: -1px;
+}
+
+.discovery-section-heading p {
+  color: #858477;
+  font-size: 13px;
+}
+
+.career-count {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #8A3B08;
+  padding-bottom: 8px;
+}
+
+.career-filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 35px 0;
+}
+
+.career-filter {
+  border: 1px solid #DED7C9;
+  background: transparent;
+  color: #62665F;
+  padding: 11px 19px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.career-filter:hover,
+.career-filter.active {
+  background: #2E4365;
+  border-color: #2E4365;
+  color: white;
+}
+
+/* CAREER CARDS */
+
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.career-card {
+  background: #FFFEFA;
+  border: 1px solid #EAE3D7;
+  padding: 27px;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+  animation: cardAppear 0.5s ease both;
+}
+
+.career-card:hover {
+  transform: translateY(-7px);
+  border-color: #E5C58C;
+  box-shadow: 0 18px 45px rgba(46, 67, 101, 0.09);
+}
+
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.career-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.career-icon {
+  width: 49px;
+  height: 49px;
+  background: #F5EBD7;
+  color: #8A3B08;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  font-size: 25px;
+}
+
+.save-career {
+  border: none;
+  background: transparent;
+  color: #A5A195;
+  font-size: 25px;
+  cursor: pointer;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.save-career:hover {
+  transform: scale(1.2);
+  color: #8A3B08;
+}
+
+.save-career.saved {
+  color: #C45D42;
+}
+
+.career-category {
+  color: #A46C22;
+  font-size: 9px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.career-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 600;
+  margin: 10px 0;
+  color: #26334A;
+}
+
+.career-description {
+  font-size: 12px;
+  color: #858477;
+  line-height: 1.8;
+  min-height: 44px;
+}
+
+.career-match {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 23px;
+  align-items: center;
+}
+
+.career-match span,
+.career-details span {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #929083;
+  font-weight: 800;
+}
+
+.career-match strong {
+  font-size: 17px;
+  color: #8A3B08;
+}
+
+.career-match-bar {
+  height: 5px;
+  background: #EEE9DF;
+  border-radius: 10px;
+  margin: 10px 0 24px;
+  overflow: hidden;
+}
+
+.career-match-bar div {
+  height: 100%;
+  background: linear-gradient(90deg, #E59D2C, #F3D58D);
+  border-radius: 10px;
+}
+
+.career-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  border-top: 1px solid #EEE9DF;
+  border-bottom: 1px solid #EEE9DF;
+  padding: 17px 0;
+}
+
+.career-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.career-details strong {
+  font-size: 11px;
+  color: #2E4365;
+  line-height: 1.5;
+}
+
+.career-skills {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 17px 0 22px;
+}
+
+.career-skills span {
+  background: #F4F0E8;
+  color: #66675F;
+  padding: 7px 10px;
+  font-size: 9px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.career-explore-button {
+  width: 100%;
+  height: 43px;
+  border: 1px solid #2E4365;
+  background: transparent;
+  color: #2E4365;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.25s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.career-explore-button:hover {
+  background: #2E4365;
+  color: white;
+}
+
+.career-explore-button span {
+  font-size: 16px;
+}
+
+.career-empty {
+  text-align: center;
+  padding: 70px 20px;
+  color: #858477;
+}
+
+.career-empty > span {
+  font-size: 40px;
+}
+
+.career-empty h3 {
+  font-family: "Playfair Display", serif;
+  color: #26334A;
+  font-size: 25px;
+}
+
+/* BOTTOM CTA */
+
+.discovery-bottom {
+  margin: 0 7% 75px;
+  padding: 48px 55px;
+  background: #EBDDC5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  border-radius: 8px;
+}
+
+.discovery-bottom > div > span {
+  color: #8A3B08;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.discovery-bottom h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 29px;
+  font-weight: 500;
+  margin: 12px 0;
+  color: #26334A;
+}
+
+.discovery-bottom p {
+  font-size: 12px;
+  color: #777266;
+  line-height: 1.7;
+  max-width: 500px;
+}
+
+.discovery-bottom-button {
+  flex-shrink: 0;
+  background: #2E4365;
+  color: white;
+  text-decoration: none;
+  padding: 16px 22px;
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.discovery-bottom-button:hover {
+  background: #8A3B08;
+}
+
+.discovery-footer {
+  border-top: 1px solid #E9E2D5;
+  padding: 28px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.discovery-footer > span {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  color: #2E4365;
+  font-size: 24px;
+}
+
+.discovery-footer p {
+  font-size: 11px;
+  color: #858477;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+  .discovery-hero {
+    padding: 65px 7%;
+  }
+
+  .discovery-hero-art {
+    transform: scale(0.8);
+    margin-right: -25px;
+  }
+
+  .career-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .discovery-topbar {
+    padding: 0 6%;
+    height: 70px;
+  }
+
+  .discovery-hero {
+    padding: 65px 7%;
+  }
+
+  .discovery-hero-art {
+    display: none;
+  }
+
+  .discovery-hero h1 {
+    font-size: 43px;
+  }
+
+  .discovery-section {
+    padding: 65px 6%;
+  }
+
+  .discovery-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .career-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .discovery-bottom {
+    margin: 0 5% 50px;
+    padding: 30px 25px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .discovery-bottom h2 {
+    font-size: 25px;
+  }
+
+  .discovery-footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .discovery-search {
+    gap: 8px;
+    padding: 0 10px;
+  }
+
+  .search-shortcut {
+    display: none;
+  }
+
+  .career-details {
+    grid-template-columns: 1fr;
+  }
+}
