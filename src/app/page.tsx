@@ -1,3 +1,20 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
+type StudentProfile = {
+  name?: string;
+  age?: string;
+  location?: string;
+  education?: string;
+  institution?: string;
+  stream?: string;
+  marks?: string;
+  interests?: string[];
+  strengths?: string[];
+  careerGoal?: string;
+};
+
 const stats = [
   { label: "Career matches", value: "12", icon: "✦" },
   { label: "Skills identified", value: "08", icon: "◇" },
@@ -11,6 +28,24 @@ const careers = [
 ];
 
 export default function Home() {
+  const [studentProfile, setStudentProfile] =
+    useState<StudentProfile | null>(null);
+
+  useEffect(() => {
+    try {
+      const savedProfile = localStorage.getItem("acado_student_profile");
+
+      if (savedProfile) {
+        setStudentProfile(JSON.parse(savedProfile));
+      }
+    } catch (error) {
+      console.error("Unable to load student profile:", error);
+    }
+  }, []);
+
+  const studentName = studentProfile?.name?.trim() || "Student";
+  const studentInitial = studentName.charAt(0).toUpperCase();
+
   return (
     <main className="dashboard">
 
@@ -46,11 +81,12 @@ export default function Home() {
             <p>Your next step is closer than you think.</p>
             <button>Explore guidance ↗</button>
           </div>
+
           <div className="profile">
-            <div className="avatar">S</div>
+            <div className="avatar">{studentInitial}</div>
             <div>
-              <strong>Student Account</strong>
-              <span>Personal workspace</span>
+              <strong>{studentName}</strong>
+              <span>{studentProfile?.education || "Personal workspace"}</span>
             </div>
             <span className="profile-menu">···</span>
           </div>
@@ -63,10 +99,11 @@ export default function Home() {
             <span className="breadcrumb">WORKSPACE / </span>
             <span className="breadcrumb-current">OVERVIEW</span>
           </div>
+
           <div className="topbar-right">
             <span className="date">YOUR JOURNEY STARTS HERE</span>
             <button className="notification">♧</button>
-            <div className="top-avatar">S</div>
+            <div className="top-avatar">{studentInitial}</div>
           </div>
         </header>
 
@@ -74,12 +111,31 @@ export default function Home() {
 
           <section className="welcome">
             <div>
-              <span className="eyebrow">TUESDAY, DECEMBER 01, 2026</span>
-              <h1>Your future isn't<br />a <em>guessing game.</em></h1>
+              <span className="eyebrow">
+                WELCOME BACK, {studentName.toUpperCase()}
+              </span>
+
+              <h1>
+                Your future isn't<br />a <em>guessing game.</em>
+              </h1>
+
               <p>
                 Every great career begins with understanding yourself.
                 Let's make your next move count.
               </p>
+
+              {studentProfile && (
+                <p>
+                  {studentProfile.education || ""}
+                  {studentProfile.stream
+                    ? ` · ${studentProfile.stream}`
+                    : ""}
+                  {studentProfile.location
+                    ? ` · ${studentProfile.location}`
+                    : ""}
+                </p>
+              )}
+
               <button className="primary-btn">
                 Explore my career path <span>↗</span>
               </button>
@@ -144,7 +200,10 @@ export default function Home() {
                 </div>
                 <span className="roadmap-icon">⌁</span>
               </div>
-              <p>A clear direction makes every step meaningful. Start building a plan towards your dream career.</p>
+              <p>
+                A clear direction makes every step meaningful.
+                Start building a plan towards your dream career.
+              </p>
               <button className="outline-btn">Create my roadmap ↗</button>
             </div>
 

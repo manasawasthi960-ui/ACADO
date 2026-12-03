@@ -666,3 +666,386 @@ button {
     flex-wrap: wrap;
   }
 }
+
+/* ==============================
+   ACADO STUDENT ONBOARDING
+================================ */
+
+.onboarding-page {
+  min-height: 100vh;
+  background: #FAF7F0;
+  color: #26334A;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.onboarding-header {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFFEFB;
+  border-bottom: 1px solid #EDE7DA;
+}
+
+.onboarding-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #2E4365;
+  text-decoration: none;
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+}
+
+.onboarding-brand-mark {
+  background: #E59D2C;
+  width: 39px;
+  height: 39px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+
+.onboarding-header-text {
+  font-size: 9px;
+  letter-spacing: 1.8px;
+  color: #858477;
+}
+
+.onboarding-container {
+  max-width: 790px;
+  margin: auto;
+  padding: 65px 25px 30px;
+}
+
+.onboarding-intro {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.onboarding-eyebrow {
+  color: #8A3B08;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.onboarding-intro h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(39px, 6vw, 53px);
+  line-height: 1.13;
+  font-weight: 500;
+  margin: 17px 0;
+}
+
+.onboarding-intro h1 em {
+  color: #8A3B08;
+}
+
+.onboarding-intro p {
+  color: #858477;
+  font-size: 12px;
+  line-height: 1.8;
+  max-width: 480px;
+  margin: auto;
+}
+
+.onboarding-card {
+  background: #FFFEFB;
+  border: 1px solid #EDE7DA;
+  border-radius: 15px;
+  padding: 35px 40px;
+  box-shadow: 0 12px 40px rgba(46, 67, 101, .045);
+}
+
+.step-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.step-label {
+  color: #8A3B08;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.step-top h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 500;
+  margin: 9px 0 0;
+}
+
+.step-count {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  color: #E59D2C;
+}
+
+.progress-track {
+  height: 4px;
+  background: #EEE9DF;
+  border-radius: 5px;
+  margin-top: 23px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #E59D2C;
+  border-radius: 5px;
+  transition: width .3s ease;
+}
+
+.step-content {
+  min-height: 365px;
+  padding-top: 25px;
+}
+
+.form-description {
+  color: #858477;
+  font-size: 11px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.form-section label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  margin: 19px 0 9px;
+  color: #2E4365;
+}
+
+.form-section input {
+  width: 100%;
+  padding: 13px 14px;
+  background: #FAF7F0;
+  border: 1px solid #E8E1D4;
+  border-radius: 7px;
+  outline: none;
+  color: #26334A;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.form-section input:focus {
+  border-color: #E59D2C;
+  box-shadow: 0 0 0 3px rgba(229, 157, 44, .1);
+}
+
+.form-section input::placeholder {
+  color: #AAA597;
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.option-card {
+  padding: 13px 9px;
+  background: #FAF7F0;
+  border: 1px solid #E8E1D4;
+  border-radius: 7px;
+  color: #5F6570;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+  transition: all .2s;
+}
+
+.option-card:hover {
+  border-color: #E59D2C;
+}
+
+.option-card.selected {
+  background: #F8E9C9;
+  border-color: #E59D2C;
+  color: #8A3B08;
+  font-weight: 700;
+}
+
+.career-options {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.academic-note {
+  display: flex;
+  gap: 12px;
+  background: #F3E9D8;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 25px;
+}
+
+.academic-note span {
+  color: #E59D2C;
+  font-size: 19px;
+}
+
+.academic-note p {
+  color: #777064;
+  font-size: 10px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.form-error {
+  background: #FCE9E5;
+  color: #9B3528;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 11px;
+  margin-top: 15px;
+}
+
+.onboarding-actions {
+  border-top: 1px solid #EEE9DF;
+  padding-top: 22px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.back-btn {
+  color: #858477;
+  font-size: 11px;
+  background: transparent;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.onboarding-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #2E4365;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 13px 20px;
+  font-family: inherit;
+  font-size: 11px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.onboarding-primary:hover {
+  background: #8A3B08;
+}
+
+.onboarding-footer {
+  text-align: center;
+  color: #AAA597;
+  font-size: 8px;
+  letter-spacing: 1.3px;
+  margin-top: 35px;
+}
+
+.completion-card {
+  max-width: 570px;
+  margin: 100px auto;
+  padding: 45px;
+  text-align: center;
+  background: #FFFEFB;
+  border: 1px solid #EDE7DA;
+  border-radius: 15px;
+}
+
+.completion-icon {
+  width: 60px;
+  height: 60px;
+  background: #F3D58D;
+  color: #2E4365;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  margin: 0 auto 22px;
+}
+
+.completion-card h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 500;
+}
+
+.completion-card h1 em {
+  color: #8A3B08;
+}
+
+.completion-card > p {
+  color: #858477;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.summary-box {
+  background: #FAF7F0;
+  border-radius: 9px;
+  padding: 18px;
+  margin: 25px 0;
+  text-align: left;
+}
+
+.summary-box div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #E8E1D4;
+  font-size: 11px;
+}
+
+.summary-box div:last-child {
+  border: none;
+}
+
+.summary-box span {
+  color: #858477;
+}
+
+.summary-box strong {
+  text-align: right;
+  color: #2E4365;
+}
+
+@media (max-width: 600px) {
+  .onboarding-container {
+    padding: 40px 15px;
+  }
+
+  .onboarding-card {
+    padding: 25px 19px;
+  }
+
+  .option-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .onboarding-header {
+    padding: 0 20px;
+  }
+
+  .onboarding-header-text {
+    font-size: 7px;
+  }
+
+  .step-content {
+    min-height: 400px;
+  }
+
+  .completion-card {
+    margin: 50px 15px;
+    padding: 30px 20px;
+  }
+}
